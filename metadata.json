@@ -1,0 +1,5 @@
+{
+  "name": "Cloudflare Vibesdk Interactive Report",
+  "description": "An interactive repository analysis tool for the Cloudflare Vibesdk project, built with React and Gemini API. It provides an overview, architecture explorer, customization guide, and file browser.",
+  "requestFramePermissions": []
+}
